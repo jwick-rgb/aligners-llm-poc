@@ -1,0 +1,11 @@
+open3d # for rendering 3D objects
+
+numpy # for managing geometry of meshes
+
+trimesh # for geometry processing (volume, surface area, slicing, repairing meshes)
+
+pyglet<2  # helps with the viewer
+
+plyfile # parse the raw data without visualization
+
+pillow

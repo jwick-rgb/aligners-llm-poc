@@ -1,0 +1,8 @@
+# Ignore specific files
+package.json
+package-lock.json
+vite.config
+
+# Ignore a directory
+node_modules/
+.venv/
