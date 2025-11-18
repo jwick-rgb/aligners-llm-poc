@@ -1,7 +1,7 @@
 # Ignore specific files
 package.json
 package-lock.json
-vite.config
+vite.config.cjs
 
 # Ignore a directory
 node_modules/

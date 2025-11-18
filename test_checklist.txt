@@ -1,0 +1,66 @@
+per your earlier question: here are my columns - 
+
+treatments (patient_id, aligners_required,duration_mos, complexity)
+
+
+1. Show me the latest scan for sarah johnson (passed)
+2. Share treatment information for jane willow (passed)
+3. When is Tammy Keaton's birthday (passed)
+4. Who is our youngest (or oldest) patient 
+5. Which patients have moderate treatment plans? (passed) - Sara, Michael
+6. Who needs the most aligners? 
+7. Who has the lowest range of treatment duration? 
+8. List all treatment complexities and their patients 
+9. Which patients are still in their teenage years? (passed) - JS, TK, JW
+10. Who are our male (or female) patients?
+
+
+1. What objects are in the scene (passed)
+2. Select INCISOR (passed)
+3. Select Tooth_45 (passed)
+4. Move (selection) by 2 units dX (passed)
+
+
+
+which patients have treatment plans of moderate complexity (Sarah, Michael)
+which patients have treatment plans of high complexity (Tammy, John)
+which patients have treatment plans of extreme complexity (Jane)
+
+who is the youngest patient
+
+what are the treatment details for Jane Willow (LOW480)
+
+what is the birthdate for 
+
+
+I asked Chat to "select Incisors". It responded with "The Incisors have been selected." But transform controls did not attach to them in the viewer. Nor were they highlighted.
+
+Tooth_45
+
+
+
+
+test script ->
+-zoom in a bit and select a tooth
+-translate and rotate using mouse
+-select another tooth
+-use transform panel to translate and rotate
+-use toolbar to attach premolar group
+-translate using mouse
+-use chat to "select molar"
+-use chat to "move molar by 5 units dz"
+-use chat for:
+	a.Show me the latest scan for jane willow (passed)
+	b. Share treatment information for jane willow (passed)
+	c. Which patients have moderate treatment plans?
+	d. Which patients are still in their teenage years?
+-upload new scan (using '+' in chat bar) for existing patient
+
+	
+
+
+
+
+
+
+

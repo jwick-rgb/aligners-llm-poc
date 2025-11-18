@@ -130,6 +130,7 @@ npm run dev
 - Inputs: 
 	- '/public/assets/teeth_gums.glb'
 	- '/public/assets/teeth_texture.png'
+  - '/public/assets/gums_texture.png'
 	- '/public/env/studio.hdr'
 - Outputs:
 	opens local network portal -> 'http://localhost:5173/' to view object
